@@ -2,21 +2,21 @@
 
 ### <a name="timeline"></a>Timeline
 
-[Assignment 1](https://nbviewer.org/github/lalessan/comsocsci2024/blob/main/assignments/Assignment1.ipynb?flash_cache=True)     
+[Assignment 1](https://nbviewer.org/github/TheYuanLiao/comsocsci2025/blob/main/assignments/Assignment1.ipynb)     
 Posted: During Lecture 4      
-Due: Tuesday, Feb 27th, 23:59
+Due: Tuesday, Mar 4th, 23:59
 
-Assignment 2.   
+[Assignment 2](https://nbviewer.org/github/TheYuanLiao/comsocsci2025/blob/main/assignments/Assignment2.ipynb)  
 Posted: During Lecture 8  
-Due: Tuesday, Apr 2nd, 23:59  
+Due: Tuesday, Apr 1st, 23:59  
 
 
 _Project Assignment A_  
-Slides Due: Tuesday, Apr 16th, 23:59
-Presentation: Wednesday, Apr 19th (in class)
+Slides Due: Tuesday, Apr 22nd, 23:59  
+Presentation: Wednesday, Apr 23rd (in class)
 
 _Project Assignment B_  
-Due: Friday, May 10th, 23:59  
+Due: Friday, May 16th, 23:59  
 
 
 ### <a name="assignments12"></a>Assignments 1 and 2
@@ -51,7 +51,7 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 
 * [Standford Large Networks Dataset Collection](https://snap.stanford.edu/data/) is a collection of large network datasets.
-* [Twitter API](https://developer.twitter.com/en/docs/twitter-api). You can use the Twitter API to collect data about Twitter users and their tweets.
+* [X API](https://developer.x.com/en/docs/x-api). You can use the X API to collect data about X users and their tweets.
 * [Wikipedia API](https://www.mediawiki.org/wiki/API:Main_page) You can collect Wikipedia data for whatever you are into.
 * You can also use data from specialized wikis (examples include [Wookiepedia](https://starwars.fandom.com/wiki/Main_Page), [Game of Thrones Wiki](https://gameofthrones.fandom.com/wiki/Game_of_Thrones_Wiki), [Simpson's Wiki](https://simpsons.fandom.com/wiki/Simpsons_Wiki), etc)
 * [Netzschleuder](https://networks.skewed.de/). Another collection of Network Datasets.
