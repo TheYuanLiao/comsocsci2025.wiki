@@ -32,7 +32,7 @@ This week is divided in two parts. First, we will finalize the data collection a
 
 
  
-**Week 4: Networks I - Introduction to Network Science**
+[**Week 4: Networks I - Introduction to Network Science**](https://nbviewer.org/github/TheYuanLiao/comsocsci2025/blob/main/lectures/Week4.ipynb?flash_cache=True)
 
 This week, we get started with Networks. First, we talk about the History of Networks and the basic network formalism and notation. Next, we will create, analyse, and visualize the Network of Computational Social Scientists. 
  * __Reading__: [Chapters 1 and 2 of the Network Science book](http://networksciencebook.com/chapter/1)
