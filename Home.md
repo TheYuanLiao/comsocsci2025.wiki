@@ -39,7 +39,7 @@ This week, we get started with Networks. First, we talk about the History of Net
 
 
  
-**Week 5: Networks II - Properties of Real World Networks**
+[**Week 5: Networks II - Properties of Real World Networks**](https://nbviewer.org/github/TheYuanLiao/comsocsci2025/blob/main/lectures/Week5.ipynb?flash_cache=True)
 
 More on networks! First some talking by me, where you will learn about heavy tailed distributions and the properties of real-world social networks. Then, you will use the NetworkX library to visualise and investigate the properties of the Computational Social Scientists Network. You will study properties of this network and compare it to a random network model.
 
