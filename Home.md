@@ -51,7 +51,7 @@ Today we will study the network of Computational Social Scientists more in depth
  * __Reading__: [Chapter 7 of the Network Science book](http://networksciencebook.com/chapter/7)(the most important sections are 7.1 to 7.3); [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9) (you can skip 9.3, 9.5 and 9.7).
 
 
-**Week 7: Text 1 - The Basics**
+[**Week 7: Text 1 - The Basics**](https://nbviewer.jupyter.org/github/TheYuanLiao/comsocsci2025/blob/main/lectures/Week7.ipynb?flash_cache=True)
   
 We're changing gears. We've looked at the network of Computational Social Scientists. Now we'll put together the tools for working with the text. We will learn the basics, then  get real and work with the text from the papers' abstracts. 
   
