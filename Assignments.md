@@ -6,8 +6,8 @@
 Posted: During Lecture 4      
 Due: Tuesday, Mar 4th, 23:59
 
-Assignment 2  
-Posted: During Lecture 8  
+[Assignment 2](https://nbviewer.org/github/TheYuanLiao/comsocsci2025/blob/main/assignments/Assignment2.ipynb)    
+Posted: Between Lectures 7 and 8  
 Due: Tuesday, Apr 1st, 23:59  
 
 
