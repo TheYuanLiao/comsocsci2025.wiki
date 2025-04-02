@@ -75,7 +75,7 @@ The first part of the final project is a 5 minute presentation, which should exp
 But other than that, there are no constraints on the format. Note that you will present to the entire class.
 
 Handing in the assignment: Simply upload your slides on DTU Learn.
-Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
+Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the presentation.
 
 #### Project Assignment B
 
