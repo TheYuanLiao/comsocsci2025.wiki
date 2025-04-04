@@ -35,7 +35,6 @@ What we will cover during the meeting:
 |----------|-------|-------------|------------|
 | Group 1  | Apr 2 | 9:00-9:15   | H060, B324 |
 | Group 18 | Apr 2 | 9:15-9:30   | H060, B324 |
-| Group 2  | Apr 2 | 9:30-9:45   | H060, B324 |
 | Group 17 | Apr 2 | 9:45-10:00  | H060, B324 |
 | Group 3  | Apr 2 | 10:15-10:30 | H060, B324 |
 | Group 16 | Apr 2 | 10:30-10:45 | H060, B324 |
@@ -44,9 +43,6 @@ What we will cover during the meeting:
 | Group 6  | Apr 2 | 11:15-11:30 | H060, B324 |
 | Group 14 | Apr 2 | 11:30-11:45 | H060, B324 |
 | Group 7  | Apr 2 | 11:45-12:00 | H060, B324 |
-| Group 13 | Apr 9 | 9:00-9:15   | H060, B324 |
-| Group 8  | Apr 9 | 9:15-9:30   | H060, B324 |
-| Group 12 | Apr 9 | 9:30-9:45   | H060, B324 |
-| Group 9  | Apr 9 | 9:45-10:00  | H060, B324 |
-| Group 11 | Apr 9 | 10:15-10:30 | H060, B324 |
-| Group 10 | Apr 9 | 10:30-10:45 | H060, B324 |
+
+Groups 2, 8, 9, 10, 11, 12, and 13 shall mark your preferred timeslot [here](https://docs.google.com/spreadsheets/d/1UeSoec_nj4fmcOONT6nzCODmr38cFYjgBUBQO7CmDO0/edit?usp=sharing).
+And we meet online.
