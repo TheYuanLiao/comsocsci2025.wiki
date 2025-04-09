@@ -46,3 +46,30 @@ What we will cover during the meeting:
 
 Groups 2, 8, 9, 10, 11, 12, and 13 shall mark your preferred timeslot [here](https://docs.google.com/spreadsheets/d/1UeSoec_nj4fmcOONT6nzCODmr38cFYjgBUBQO7CmDO0/edit?usp=sharing).
 And we meet online.
+
+### <a name="meetings"></a>Project Assignment A- Presentation day
+On Wednesday, April 23 (9:00–12:00), each group will present their project idea at H060, B324.
+You may pre-record your presentation (.mp4) or present live (.pptx, .pdf); however, every group must be present to provide feedback to one another. 
+You will use my laptop to display the slides/videos you submit on DTU Learn (submission deadline: Tuesday, April 22 at 23:59).
+
+| Group     | Start Time | End Time | Notes                   |
+|-----------|------------|----------|-------------------------|
+| Group 12  | 09:00      | 09:10    | Presentation & feedback |
+| Group 4   | 09:10      | 09:20    | Presentation & feedback |
+| Group 18  | 09:20      | 09:30    | Presentation & feedback |
+| Group 1   | 09:30      | 09:40    | Presentation & feedback |
+| Group 15  | 09:40      | 09:50    | Presentation & feedback |
+| Group 9   | 09:50      | 10:00    | Presentation & feedback |
+| Group 10  | 10:00      | 10:10    | Presentation & feedback |
+| Group 8   | 10:10      | 10:20    | Presentation & feedback |
+| **Break** | 10:20      | 10:25    | 5-minute break          |
+| Group 6   | 10:25      | 10:35    | Presentation & feedback |
+| Group 14  | 10:35      | 10:45    | Presentation & feedback |
+| Group 13  | 10:45      | 10:55    | Presentation & feedback |
+| Group 11  | 10:55      | 11:05    | Presentation & feedback |
+| Group 3   | 11:05      | 11:15    | Presentation & feedback |
+| Group 7   | 11:15      | 11:25    | Presentation & feedback |
+| **Break** | 11:25      | 11:30    | 5-minute break          |
+| Group 16  | 11:30      | 11:40    | Presentation & feedback |
+| Group 2   | 11:40      | 11:50    | Presentation & feedback |
+| Group 17  | 11:50      | 12:00    | Presentation & feedback |
